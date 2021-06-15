@@ -1,1 +1,1 @@
-Welcome to the bipartite-graph-generation wiki!
+When working, go directly to the "Examples of graphs" page.
