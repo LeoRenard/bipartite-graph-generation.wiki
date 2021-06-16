@@ -10,3 +10,7 @@ p-value = 0.106
 p-value = 0.18
 ![graph_P196](https://imagizer.imageshack.com/img924/734/WTRmMv.png)
 p-value = 0.224
+![graph_P110](https://imagizer.imageshack.com/img923/2599/vEq6hH.png)
+p-value not yet calculated
+![graph_P509](https://imagizer.imageshack.com/img924/5470/Og5LkH.png)
+p-value not yet calculated
