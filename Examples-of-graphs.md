@@ -11,6 +11,6 @@ d-statistic = 0.18
 ![graph_P196](https://imagizer.imageshack.com/img924/734/WTRmMv.png)
 d-statistic = 0.224
 ![graph_P110](https://imagizer.imageshack.com/img923/2599/vEq6hH.png)
-d-statistic not yet calculated
+d-statistic = 0.179
 ![graph_P509](https://imagizer.imageshack.com/img924/5470/Og5LkH.png)
-d-statistic not yet calculated
+d-statistic = 0.0996
