@@ -4,6 +4,9 @@ There is **p-value** of each graph below right, calculated with the Kolmogorv-Sm
 
 ![graph_P3912](https://imagizer.imageshack.com/img922/8971/rLgkx0.png)
 d-statistic = 0.216
+
+***
+
 ![graph_P4000](https://imagizer.imageshack.com/img923/2667/cIPeSb.png)
 d-statistic = 0.106
 ![graph_P3501](https://imagizer.imageshack.com/img923/6662/dlYYwj.png)
