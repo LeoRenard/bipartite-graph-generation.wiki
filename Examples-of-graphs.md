@@ -14,3 +14,19 @@ d-statistic = 0.224
 d-statistic = 0.179
 ![graph_P509](https://imagizer.imageshack.com/img924/5470/Og5LkH.png)
 d-statistic = 0.0996
+![graph_P65](https://imagizer.imageshack.com/img923/4322/EKRZaF.png)
+d-statistic = 0.0944
+![graph_P149](https://imagizer.imageshack.com/img922/903/zkTPSt.png)
+d-statistic = 0.0667
+![graph_P2079](https://imagizer.imageshack.com/img924/7226/OmCOvk.png)
+d-statistic = 0.154
+![graph_P103](https://imagizer.imageshack.com/img924/5558/VQjS4O.png)
+d-statistic = 0.175
+![graph_P6379](https://imagizer.imageshack.com/img922/9861/8lbr8R.png)
+d-statistic = 0.131
+![graph_P2094](https://imagizer.imageshack.com/img923/462/2m7pIG.png)
+d-statistic = 0.073
+![graph_P140](https://imagizer.imageshack.com/img922/3155/n05CgN.png)
+d-statistic = 0.114
+![graph_P102](https://imagizer.imageshack.com/img922/6199/McvxNh.png)
+d-statistic = 0.068
