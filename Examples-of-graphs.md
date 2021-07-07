@@ -2,22 +2,25 @@ Examples of graphs displaying the probability of connectivity of **real data** (
 There is **d-statistic** of each graph below right, calculated with the Kolmogorv-Smirnov test ([Apache Commons Maths](https://commons.apache.org/proper/commons-math/)).
 
 ***
-
+[P3912 : newspaper format ](https://www.wikidata.org/wiki/Property:P3912)
 
 ![graph_P3912](https://imagizer.imageshack.com/img922/8971/rLgkx0.png)
 d-statistic = 0.216
 
 ***
+[P4000 : has fruit type](https://www.wikidata.org/wiki/Property:P4000)
 
 ![graph_P4000](https://imagizer.imageshack.com/img923/2667/cIPeSb.png)
 d-statistic = 0.106
 
 ***
+[P3501 : Christian liturgical rite](https://www.wikidata.org/wiki/Property:P3501)
 
 ![graph_P3501](https://imagizer.imageshack.com/img923/6662/dlYYwj.png)
 d-statistic = 0.18
 
 ***
+[P196 : minor planet group](https://www.wikidata.org/wiki/Property:P196)
 
 ![graph_P196](https://imagizer.imageshack.com/img924/734/WTRmMv.png)
 d-statistic = 0.224
