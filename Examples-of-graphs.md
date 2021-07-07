@@ -24,52 +24,52 @@ d-statistic = 0.224
 
 ***
 
-![graph_P110](https://imagizer.imageshack.com/img923/2599/vEq6hH.png)
+![graph_P110](https://imagizer.imageshack.com/img922/1783/zRfKhF.png)
 d-statistic = 0.179
 
 ***
 
-![graph_P509](https://imagizer.imageshack.com/img924/5470/Og5LkH.png)
+![graph_P509](https://imagizer.imageshack.com/img924/2321/tz2ESp.png)
 d-statistic = 0.0996
 
 ***
 
-![graph_P65](https://imagizer.imageshack.com/img923/4322/EKRZaF.png)
+![graph_P65](https://imagizer.imageshack.com/img924/6853/NJs7vF.png)
 d-statistic = 0.0944
 
 ***
 
-![graph_P149](https://imagizer.imageshack.com/img922/903/zkTPSt.png)
+![graph_P149](https://imagizer.imageshack.com/img923/5636/jcPeLh.png)
 d-statistic = 0.0667
 
 ***
 
-![graph_P2079](https://imagizer.imageshack.com/img924/7226/OmCOvk.png)
+![graph_P2079](https://imagizer.imageshack.com/img923/8308/d9dWrS.png)
 d-statistic = 0.154
 
 ***
 
-![graph_P103](https://imagizer.imageshack.com/img924/5558/VQjS4O.png)
+![graph_P103](https://imagizer.imageshack.com/img923/4217/34razr.png)
 d-statistic = 0.175
 
 ***
 
-![graph_P6379](https://imagizer.imageshack.com/img922/9861/8lbr8R.png)
+![graph_P6379](https://imagizer.imageshack.com/img924/862/MWBftA.png)
 d-statistic = 0.131
 
 ***
 
-![graph_P2094](https://imagizer.imageshack.com/img923/462/2m7pIG.png)
+![graph_P2094](https://imagizer.imageshack.com/img924/9484/nxGJs0.png)
 d-statistic = 0.073
 
 ***
 
-![graph_P140](https://imagizer.imageshack.com/img922/3155/n05CgN.png)
+![graph_P140](https://imagizer.imageshack.com/img923/8919/IyZIOl.png)
 d-statistic = 0.114
 
 ***
 
-![graph_P102](https://imagizer.imageshack.com/img922/6199/McvxNh.png)
+![graph_P102](https://imagizer.imageshack.com/img922/356/XxwYva.png)
 d-statistic = 0.068
 
 ***
