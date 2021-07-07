@@ -23,7 +23,8 @@ d-statistic = 0.18
 d-statistic = 0.224
 
 ***
-P110 : illustrator[P110 : illustrator](https://www.wikidata.org/wiki/Property:P110)
+[P110 : illustrator](https://www.wikidata.org/wiki/Property:P110)
+
 ![graph_P110](https://imagizer.imageshack.com/img922/1783/zRfKhF.png)
 d-statistic = 0.179
 
