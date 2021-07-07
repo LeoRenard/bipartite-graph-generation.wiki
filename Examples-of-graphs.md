@@ -29,46 +29,55 @@ d-statistic = 0.224
 d-statistic = 0.179
 
 ***
+[P509 : cause of death](https://www.wikidata.org/wiki/Property:P509)
 
 ![graph_P509](https://imagizer.imageshack.com/img924/2321/tz2ESp.png)
 d-statistic = 0.0996
 
 ***
+[P65 : site of astronomical discovery](https://www.wikidata.org/wiki/Property:P65)
 
 ![graph_P65](https://imagizer.imageshack.com/img924/6853/NJs7vF.png)
 d-statistic = 0.0944
 
 ***
+[P149 : architectural style](https://www.wikidata.org/wiki/Property:P149)
 
 ![graph_P149](https://imagizer.imageshack.com/img923/5636/jcPeLh.png)
 d-statistic = 0.0667
 
 ***
+[P2079 : fabrication method](https://www.wikidata.org/wiki/Property:P2079)
 
 ![graph_P2079](https://imagizer.imageshack.com/img923/8308/d9dWrS.png)
 d-statistic = 0.154
 
 ***
+[P103 : native language](https://www.wikidata.org/wiki/Property:P103)
 
 ![graph_P103](https://imagizer.imageshack.com/img923/4217/34razr.png)
 d-statistic = 0.175
 
 ***
+[P6379 : has works in the collection](https://www.wikidata.org/wiki/Property:P6379)
 
 ![graph_P6379](https://imagizer.imageshack.com/img924/862/MWBftA.png)
 d-statistic = 0.131
 
 ***
+[P2094 : competition class](https://www.wikidata.org/wiki/Property:P2094)
 
 ![graph_P2094](https://imagizer.imageshack.com/img924/9484/nxGJs0.png)
 d-statistic = 0.073
 
 ***
+[P140 : religion](https://www.wikidata.org/wiki/Property:P140)
 
 ![graph_P140](https://imagizer.imageshack.com/img923/8919/IyZIOl.png)
 d-statistic = 0.114
 
 ***
+[P102 : member of political party](https://www.wikidata.org/wiki/Property:P102)
 
 ![graph_P102](https://imagizer.imageshack.com/img922/356/XxwYva.png)
 d-statistic = 0.068
