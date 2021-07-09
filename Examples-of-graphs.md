@@ -86,3 +86,7 @@ d-statistic = 0.114
 d-statistic = 0.068
 
 ***
+[P170 : creator](https://www.wikidata.org/wiki/Property:P170)
+
+![graph_P170](https://imagizer.imageshack.com/img924/5696/NZUX5N.png)
+d-statistic = 0.020
