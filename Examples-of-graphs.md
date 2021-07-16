@@ -91,3 +91,36 @@ d-statistic = 0.068
 
 ![graph_P170](https://imagizer.imageshack.com/img924/5696/NZUX5N.png)
 d-statistic = 0.020
+
+## Low Gini index
+
+
+[P161 : cast member ](https://www.wikidata.org/wiki/Property:P161)
+
+![graph_P161](https://imagizer.imageshack.com/img922/3459/ZGiBAK.png)
+d-statistic = 0.311
+
+***
+[P1547 : depends on software](https://www.wikidata.org/wiki/Property:P1547)
+
+![graph_P1547](https://imagizer.imageshack.com/img923/7749/OJ8JKf.png)
+d-statistic = 0.052
+
+
+***
+[P181 : taxon range map image](https://www.wikidata.org/wiki/Property:P181)
+
+![graph_P181](https://imagizer.imageshack.com/img923/632/pTzJM3.png)
+d-statistic = 0.4
+
+***
+[P3602 : candidacy in election](https://www.wikidata.org/wiki/Property:P3602)
+
+![graph_P3602](https://imagizer.imageshack.com/img924/9073/Jdw5g3.png)
+d-statistic = 0.074
+
+***
+[P451 : candidacy in election](https://www.wikidata.org/wiki/Property:P451)
+
+![graph_P451](https://imagizer.imageshack.com/img924/1494/BgOuru.png)
+d-statistic = 0.337
